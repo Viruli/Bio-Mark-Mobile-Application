@@ -83,3 +83,13 @@ The application focuses on **data security, user authentication, and account rec
 
 ## 📸 Screenshots  
 ![Logo](images/0.JPG)
+!(images/1.JPG)
+![Logo](images/2.JPG)
+![Logo](images/3.JPG)
+![Logo](images/4.JPG)
+![Logo](images/5.JPG)
+![Logo](images/6.JPG)
+![Logo](images/7.JPG)
+![Logo](images/8.JPG)
+![Logo](images/9.JPG)
+![Logo](images/10.JPG)
